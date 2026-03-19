@@ -1,3 +1,2 @@
-export function multiply(a: number, b: number): number {
-  return a * b;
-}
+export { Ticker } from './Ticker';
+export type { TickerProps } from './Ticker';
