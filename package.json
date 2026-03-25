@@ -43,7 +43,15 @@
   "keywords": [
     "react-native",
     "ios",
-    "android"
+    "android",
+    "ticker",
+    "marquee",
+    "animation",
+    "typescript",
+    "native",
+    "ease",
+    "react-native-ease",
+    "react-native-ease-ticker"
   ],
   "repository": {
     "type": "git",
